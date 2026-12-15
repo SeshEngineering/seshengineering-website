@@ -82,7 +82,7 @@
         A data-endpoint="..." attribute on a single <form> overrides this value.
      2. If FORM_ENDPOINT is empty the form posts to "/" (Netlify Forms, only works on Netlify).
      3. If sending fails, the visitor's email app opens with the message pre-filled (mailto fallback). */
-  var FORM_ENDPOINT = "";
+  var FORM_ENDPOINT = "https://script.google.com/macros/s/AKfycbxqlcYlEaxOC2Zha4ZmrkGpBx4TgdWzM4pM0KX2wWKZmJZWwViZ-Xk-eooGm6er69xeGw/exec";
   var MAX_FILE_BYTES = 5 * 1024 * 1024;
 
   function readFileAsBase64(file) {
